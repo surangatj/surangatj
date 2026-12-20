@@ -198,9 +198,9 @@
     "deletions": 0
   },
   "surangatj/daily-activity-tracker": {
-    "additions": 3280,
-    "branch_total": 3230,
-    "commits": 3218,
+    "additions": 3289,
+    "branch_total": 3239,
+    "commits": 3227,
     "deletions": 13
   },
   "surangatj/databricks-dataops-course": {
@@ -226,6 +226,12 @@
     "branch_total": 500,
     "commits": 0,
     "deletions": 0
+  },
+  "surangatj/dialog-dlk-poc": {
+    "additions": 11110,
+    "branch_total": 5,
+    "commits": 5,
+    "deletions": 11
   },
   "surangatj/dialogtraining-ai-agents": {
     "additions": 0,
@@ -355,7 +361,7 @@
   },
   "surangatj/surangatj": {
     "additions": 1385,
-    "branch_total": 152,
+    "branch_total": 153,
     "commits": 15,
     "deletions": 290
   },
@@ -367,7 +373,7 @@
   },
   "surangatj/suvini_job_scraper": {
     "additions": 8473,
-    "branch_total": 824,
+    "branch_total": 828,
     "commits": 26,
     "deletions": 726
   },

@@ -19,7 +19,7 @@
   },
   "aros-kapital/aroskapital-databricks": {
     "additions": 135010,
-    "branch_total": 490,
+    "branch_total": 492,
     "commits": 75,
     "deletions": 10096
   },
@@ -204,9 +204,9 @@
     "deletions": 0
   },
   "surangatj/daily-activity-tracker": {
-    "additions": 3303,
-    "branch_total": 3253,
-    "commits": 3241,
+    "additions": 3307,
+    "branch_total": 3257,
+    "commits": 3245,
     "deletions": 13
   },
   "surangatj/databricks-dataops-course": {
@@ -234,10 +234,10 @@
     "deletions": 0
   },
   "surangatj/dialog-dlk-poc": {
-    "additions": 18244,
-    "branch_total": 14,
-    "commits": 14,
-    "deletions": 100
+    "additions": 29132,
+    "branch_total": 16,
+    "commits": 16,
+    "deletions": 1854
   },
   "surangatj/dialogtraining-ai-agents": {
     "additions": 0,
@@ -367,7 +367,7 @@
   },
   "surangatj/surangatj": {
     "additions": 1385,
-    "branch_total": 156,
+    "branch_total": 157,
     "commits": 15,
     "deletions": 290
   },
@@ -379,7 +379,7 @@
   },
   "surangatj/suvini_job_scraper": {
     "additions": 8473,
-    "branch_total": 837,
+    "branch_total": 840,
     "commits": 26,
     "deletions": 726
   },
